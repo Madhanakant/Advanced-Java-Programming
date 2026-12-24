@@ -1,0 +1,51 @@
+# Advanced Java Programming Practice
+
+A collection of Java programs and exercises created while learning and practising core and advanced Java programming concepts.
+
+## Overview
+The repository is organised into topic-based and date-based folders. It contains small standalone programs, demonstrations and practice tasks covering object-oriented programming and common Java APIs.
+
+## Topics Practised
+Examples visible in the repository include:
+- Classes, objects and constructors
+- Inheritance and method overriding
+- Abstraction and polymorphism
+- Arrays and built-in array utility methods
+- Basic management-system exercises, such as bank, employee, examination and vehicle examples
+- Problem-solving exercises based on everyday scenarios
+
+The exact set of topics grows as new practice files are added.
+
+## Tech Stack
+- Java
+- JDK (use a recent compatible JDK)
+
+## Run a Program
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Madhanakant/Advanced-Java-Programming.git
+   cd Advanced-Java-Programming
+   ```
+2. Open a Java file in IntelliJ IDEA, Eclipse or another Java IDE.
+3. Compile and run the required class.
+
+For a standalone class with no package declaration:
+
+```bash
+javac path/to/ProgramName.java
+java -cp path/to ProgramName
+```
+
+Use the folder path and class name that match the program you want to execute. Some exercises may need to be run individually.
+
+## Repository Organisation
+Programs are grouped into folders by practice date, task or topic. Each Java file is intended to demonstrate a focused concept or exercise.
+
+## Learning Objectives
+- Strengthen Java fundamentals through implementation
+- Understand object-oriented programming in practical examples
+- Become familiar with Java's built-in APIs
+- Improve code-reading, debugging and problem-solving skills
+
+---
+Maintained by Madhanakant.
